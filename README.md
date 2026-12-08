@@ -1,3 +1,4 @@
+
 # Retail Sales & Customer Analysis
 
 ## Project Overview
@@ -43,7 +44,6 @@ An end-to-end data analytics project focused on analyzing retail sales performan
 
 The original dataset was cleaned, transformed, and analyzed for educational and portfolio purposes. Credit for the original dataset belongs to its creator.
 
-
 ## Data Cleaning & Preparation
 
 - Removed cancelled transactions.
@@ -67,7 +67,7 @@ The original dataset was cleaned, transformed, and analyzed for educational and 
 
 ## Power BI Dashboard
 
-The interactive report consists of three analytical pages:
+The developed Power BI report consists of three analytical pages. Dashboard screenshots are included in this portfolio to showcase the visualizations and analytical findings.
 
 ### 1. Sales Overview
 
@@ -76,6 +76,8 @@ The interactive report consists of three analytical pages:
 - Monthly order trends
 - Country and month filters
 
+![Sales Overview](sales-overview.png)
+
 ### 2. Customer Analysis
 
 - Customer retention metrics
@@ -83,28 +85,15 @@ The interactive report consists of three analytical pages:
 - Customer segmentation
 - Revenue contribution by customer segment
 
+![Customer Analysis](customer-analysis.png)
+
 ### 3. Product & Country Analysis
 
 - Top 10 products by revenue
 - Top 10 products by quantity sold
 - Top 10 countries by revenue
 
-## Dashboard Screenshots
-
-### Sales Overview
-
-![Sales Overview](sales-overview.png)
-
-### Customer Analysis
-
-![Customer Analysis](customer-analysis.png)
-
-### Product & Country Analysis
-
 ![Product and Country Analysis](product-country-analysis.png)
-
-
-
 
 ## Key Business Insights
 
@@ -124,23 +113,38 @@ The interactive report consists of three analytical pages:
 
 ## Repository Structure
 
-- `Online Retail workbook.xlsx` – Excel data analysis
-- `retail_cleaned.csv` – Cleaned transactional dataset
-- `retail_sales_analysis.sql` – MySQL analytical queries
-- `Retail Sales and Customer Analysis.pbix` – Interactive Power BI report
-- `README.md` – Project documentation
+| File | Description |
+|---|---|
+| README.md | Project documentation |
+| sales-overview.png | Sales performance dashboard |
+| customer-analysis.png | Customer behavior and retention dashboard |
+| product-country-analysis.png | Product and geographical performance dashboard |
+
+### Portfolio Note
+
+This repository currently contains project documentation, dashboard screenshots, and analytical findings. The original dataset is available through the UCI Machine Learning Repository.
+
+The Excel workbook, cleaned dataset, SQL scripts, and Power BI source file are not currently included in this public portfolio version.
 
 ## Skills Demonstrated
 
-Data Cleaning · Exploratory Data Analysis · SQL · Power Query · DAX · Data Visualization · Customer Segmentation · Business Intelligence · Dashboard Development · Analytical Thinking
+- Data Cleaning and Transformation
+- Exploratory Data Analysis
+- SQL and Database Analysis
+- Power Query
+- DAX
+- Data Visualization
+- Customer Segmentation
+- Business Intelligence
+- Dashboard Development
+- Analytical Thinking
 
 ## Conclusion
 
-This project demonstrates an end-to-end analytical workflow, from raw data preparation and SQL-based analysis to interactive business intelligence reporting. The findings provide actionable insights into sales performance, customer retention, and revenue growth opportunities.
+This project demonstrates an end-to-end analytical workflow, from raw data preparation and SQL-based analysis to business intelligence reporting. The findings provide actionable insights into sales performance, customer retention, and revenue growth opportunities.
 
 ## Author
 
 **Chamodi Umayangana**
 
-Aspiring Data Analyst | IT Undergraduate# retail-sales-customer-analysis
-End-to-end retail sales and customer analysis using Excel, MySQL, and Power BI.
+Aspiring Data Analyst | IT Undergraduate
